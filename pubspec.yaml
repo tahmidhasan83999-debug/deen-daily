@@ -7,7 +7,9 @@ environment:
   sdk: '>=3.3.0 <4.0.0'
 
 dependencies:
-  flutter:
+  flutter:#!/bin/bash
+set -e
+flutter create --platforms=android .
     sdk: flutter
 
 flutter:
