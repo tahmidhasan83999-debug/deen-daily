@@ -1,0 +1,20 @@
+Deen Daily — GitHub-এ আপলোড করার নির্দেশনা
+
+ZIP Extract করলে deen_daily ফোল্ডার পাবেন।
+GitHub repository-র মূল (root) জায়গায় এই ফোল্ডারের ভেতরের সব ফাইল ও ফোল্ডার আপলোড করবেন।
+
+সঠিক কাঠামো:
+repository/
+  codemagic.yaml
+  pubspec.yaml
+  README.md
+  GITHUB_UPLOAD_BN.txt
+  lib/
+    main.dart
+
+গুরুত্বপূর্ণ:
+- ZIP ফাইলটি ZIP হিসেবেই GitHub-এ আপলোড করবেন না; Extract করে ভেতরের ফাইলগুলো আপলোড করবেন।
+- lib ফোল্ডারটি এবং তার ভেতরের main.dart অক্ষত রাখবেন।
+- codemagic.yaml workflow build-এর শুরুতে Android platform files তৈরি করে তারপর APK build করার চেষ্টা করবে।
+- Build সফল হবে—এ নিশ্চয়তা নয়; ব্যর্থ হলে নতুন log দেখে সংশোধন করতে হবে।
+- এটি প্রাথমিক UI starter, সম্পূর্ণ ইসলামিক অ্যাপ নয়। কুরআন, যাচাইকৃত দোয়া/হাদিস, নামাজের সময়, কিবলা ইত্যাদি পূর্ণ ফিচার এখনো বাস্তবায়িত হয়নি। Play Store-এ প্রকাশের আগে সেগুলো তৈরি ও যাচাই করতে হবে।
